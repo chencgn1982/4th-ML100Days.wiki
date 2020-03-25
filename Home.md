@@ -1,3 +1,3 @@
-#ignore warning
-import warnings
+#ignore warning<\n>
+import warnings<\n>
 warnings.filterwarnings('ignore')
