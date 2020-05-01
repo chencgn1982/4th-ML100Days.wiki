@@ -1,3 +1,1 @@
-#ignore warning  
-import warnings  
-warnings.filterwarnings('ignore')
+https://github.com/chencgn1982/4th-ML100Days/wiki/_new
